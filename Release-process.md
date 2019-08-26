@@ -16,11 +16,11 @@
 
 5. Test if package can be uploaded to PyPi test repository
 
-        python3 -m twine upload --repository-url https://test.pypi.org/legacy/ dist/*
+        python3 -m twine upload --sign --repository-url https://test.pypi.org/legacy/ dist/*
 
 6. If upload succeeds upload to main repository
 
-        python3 -m twine upload  dist/*
+        python3 -m twine upload --sign dist/*
 
 7. Create and sign release tage
 
