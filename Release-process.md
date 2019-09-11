@@ -1,3 +1,5 @@
+## Manual (old approach)
+
 1. Make sure that all tests pass
 2. Remove old `dist` files
 
@@ -31,3 +33,9 @@
         git push --tags
 
 9. Increment package version
+
+## With Travis (current approach)
+
+See [PyPI deployment](https://docs.travis-ci.com/user/deployment/pypi/)
+
+Follow steps 7 to 9 from manual process.
