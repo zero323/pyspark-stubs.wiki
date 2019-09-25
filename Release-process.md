@@ -38,4 +38,6 @@
 
 See [PyPI deployment](https://docs.travis-ci.com/user/deployment/pypi/)
 
-Follow steps 7 to 9 from manual process.
+1. Execute steps 2, 3 and 5 from the manual process. This ensures that there are no issues and the package is uploadable.
+
+2. Follow steps 7 to 9 from manual process.
