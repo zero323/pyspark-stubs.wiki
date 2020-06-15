@@ -34,10 +34,12 @@
 
 9. Increment package version
 
+10. In case of minor (i.e. 2.3 to 2.4) or major (i.e. 2.4 to 3.0) change be sure to updated [`SPARK_BRANCH`](https://github.com/zero323/pyspark-stubs/blob/da4e8872e16fda307539b2ba14b7a14df1a28258/.travis.yml#L7) variable in `.travis.yml`.
+
 ## With Travis (current approach)
 
 See [PyPI deployment](https://docs.travis-ci.com/user/deployment/pypi/)
 
 1. Execute steps 2, 3 and 5 from the manual process. This ensures that there are no issues and the package is uploadable.
 
-2. Follow steps 7 to 9 from manual process.
+2. Follow steps 7 to 10 from manual process.
