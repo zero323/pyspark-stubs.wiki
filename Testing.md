@@ -13,6 +13,8 @@ Combined we have to run `pytest` in a setup equivalent to
 MYPY_TEST_PREFIX=$PWD MYPYPATH=$PWD/third_party/3 pytest
 ```
 
+See [Travis configuration](https://github.com/zero323/pyspark-stubs/blob/master/.travis.yml) for details.
+
 ### Speeding-up data tests.
 
 Unfortunately data test are very slow. However, they're not computationally intensive are parallelize well.
