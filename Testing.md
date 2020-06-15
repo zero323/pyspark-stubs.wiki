@@ -7,6 +7,12 @@ To make them work properly we need:
 - `MYPY_TEST_PREFIX` variable pointing to `pyspark-stubs` root.
 - `MYPYPATH` variable point to `third_party/3` subdirectory.
 
+Combined we have to run `pytest` in a setup equivalent to
+
+```
+MYPY_TEST_PREFIX=$PWD MYPYPATH=$PWD/third_party/3 pytest
+```
+
 ### Speeding-up data tests.
 
 Unfortunately data test are very slow. However, they're not computationally intensive are parallelize well.
